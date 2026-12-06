@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FINTECH 💳
 
-## Getting Started
+> A modern **banking dashboard front-end** built with Next.js 15, TypeScript and Tailwind CSS: auth screens, a sidebar layout and a home dashboard for accounts and transactions.
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-Radix-111111)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## ✨ What's inside
+
+- 🔐 **Auth route group** `(auth)`: sign-in and sign-up pages with their own layout
+- 🏠 **Dashboard route group** `(root)`: sidebar navigation (Home, My Banks, Transaction History) and home page
+- 🧩 **shadcn/ui + Radix** components with `class-variance-authority` and `tailwind-merge`
+- 🧱 Typed models in `types/`, navigation config in `constants/`
+
+## 🏗️ Structure
+
+```mermaid
+flowchart TD
+    A["app/layout.tsx"] --> B["(auth)/layout"]
+    A --> C["(root)/layout<br/>sidebar + header"]
+    B --> B1["sign-in"]
+    B --> B2["sign-up"]
+    C --> C1["Home dashboard"]
+    C --> C2["My Banks · Transactions<br/>(planned)"]
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Run
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm install
+npm run dev      # http://localhost:3000
+npm run build && npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🗺️ Roadmap
 
-## Learn More
+- [x] Project scaffold, routing groups, UI primitives
+- [ ] Authentication backend and sessions
+- [ ] Bank linking and transaction history
+- [ ] Money transfer flow
 
-To learn more about Next.js, take a look at the following resources:
+> For a full banking platform with real backend services, see **[SentinelBank](https://github.com/Nayeemshaik29/SentinelBank)**.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+<p align="center">Built by <a href="https://github.com/Nayeemshaik29"><b>Shaik Nayeem Basha</b></a> · <a href="https://nayeem-shaik.vercel.app">Portfolio</a></p>
