@@ -1,5 +1,7 @@
 # FINTECH 💳
 
+<p align="center"><img src="docs/banner.svg" width="100%" alt="FINTECH banner"/></p>
+
 > A modern **banking dashboard front-end** built with Next.js 15, TypeScript and Tailwind CSS: auth screens, a sidebar layout and a home dashboard for accounts and transactions.
 
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs)
