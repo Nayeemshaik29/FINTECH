@@ -12,23 +12,42 @@
 
 ## ✨ What's inside
 
-> 🚧 **Early scaffold.** The routing, tooling and design assets are in place; the screens themselves are still placeholders.
+- 🏠 **Dashboard:** welcome header, total balance with a donut split across accounts, recent transactions, bank-card previews
+- 🏦 **My Banks:** card view of every linked account (checking, savings, credit)
+- 🧾 **Transaction History:** table with amount colouring, status and category pills
+- 💸 **Transfer Funds:** validated form (UI only, nothing is sent)
+- 🔐 **Log in / Sign up:** responsive forms with client-side validation
+- 📱 **Responsive:** fixed sidebar on desktop, hamburger menu on mobile
+- 🧩 Tailwind design tokens, Radix `Label`, Inter + IBM Plex Serif fonts
 
-- 🗂️ **Two route groups:** `(auth)` for sign-in / sign-up and `(root)` for the dashboard, each with its own layout
-- 🧭 **Navigation config** in `constants/` (Home, My Banks, Transaction History) ready for a sidebar
-- 🎨 **Icon set** in `public/icons/` and typed models in `types/`
-- 🧩 **shadcn/ui + Radix** set up with `class-variance-authority` and `tailwind-merge`
+> 🚧 **Demo data only.** Accounts and transactions are fictional (`lib/demo-data.ts`) and the auth and transfer forms are not connected to a backend yet.
+
+## 📸 Screenshots
+
+<p align="center"><img src="docs/shot-dashboard.jpg" width="100%" alt="Dashboard with sidebar, total balance donut, recent transactions and bank cards"/></p>
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/shot-sign-in.jpg" width="330" alt="Log in screen"/><br/><b>Log in</b></td>
+    <td align="center"><img src="docs/shot-sign-up.jpg" width="330" alt="Sign up screen with brand panel"/><br/><b>Sign up</b></td>
+    <td align="center"><img src="docs/shot-mobile.jpg" width="150" alt="Mobile dashboard"/><br/><b>Mobile</b></td>
+  </tr>
+</table>
 
 ## 🏗️ Structure
 
 ```mermaid
 flowchart TD
-    A["app/layout.tsx"] --> B["(auth)/layout"]
-    A --> C["(root)/layout<br/>sidebar (planned)"]
-    B --> B1["sign-in (placeholder)"]
-    B --> B2["sign-up (placeholder)"]
-    C --> C1["Home (placeholder)"]
-    C --> C2["My Banks · Transactions<br/>(planned)"]
+    A["app/layout.tsx<br/>fonts + globals"] --> B["(auth)/layout<br/>form + brand panel"]
+    A --> C["(root)/layout<br/>Sidebar / MobileNav"]
+    B --> B1["sign-in"]
+    B --> B2["sign-up"]
+    C --> C1["/ Dashboard"]
+    C --> C2["/my-banks"]
+    C --> C3["/transaction-history"]
+    C --> C4["/payment-transfer"]
+    C1 --> D["components: TotalBalanceBox · BankCard · TransactionsTable"]
+    D --> E["lib/demo-data.ts<br/>(swap for a real API)"]
 ```
 
 ## 🚀 Run
@@ -41,12 +60,11 @@ npm run build && npm start
 
 ## 🗺️ Roadmap
 
-- [x] Project scaffold, routing groups, icons, UI primitives
-- [ ] Sidebar and dashboard layout
-- [ ] Sign-in and sign-up forms
-- [ ] Authentication backend and sessions
-- [ ] Bank linking and transaction history
-- [ ] Money transfer flow
+- [x] Scaffold, routing groups, design tokens
+- [x] Sidebar / mobile nav, dashboard, banks, transactions, transfer and auth screens
+- [ ] Real authentication and sessions
+- [ ] Bank linking and live transactions (replace `lib/demo-data.ts`)
+- [ ] Charts by spending category
 
 > For a full banking platform with real backend services, see **[SentinelBank](https://github.com/Nayeemshaik29/SentinelBank)**.
 
