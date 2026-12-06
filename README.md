@@ -12,20 +12,22 @@
 
 ## ✨ What's inside
 
-- 🔐 **Auth route group** `(auth)`: sign-in and sign-up pages with their own layout
-- 🏠 **Dashboard route group** `(root)`: sidebar navigation (Home, My Banks, Transaction History) and home page
-- 🧩 **shadcn/ui + Radix** components with `class-variance-authority` and `tailwind-merge`
-- 🧱 Typed models in `types/`, navigation config in `constants/`
+> 🚧 **Early scaffold.** The routing, tooling and design assets are in place; the screens themselves are still placeholders.
+
+- 🗂️ **Two route groups:** `(auth)` for sign-in / sign-up and `(root)` for the dashboard, each with its own layout
+- 🧭 **Navigation config** in `constants/` (Home, My Banks, Transaction History) ready for a sidebar
+- 🎨 **Icon set** in `public/icons/` and typed models in `types/`
+- 🧩 **shadcn/ui + Radix** set up with `class-variance-authority` and `tailwind-merge`
 
 ## 🏗️ Structure
 
 ```mermaid
 flowchart TD
     A["app/layout.tsx"] --> B["(auth)/layout"]
-    A --> C["(root)/layout<br/>sidebar + header"]
-    B --> B1["sign-in"]
-    B --> B2["sign-up"]
-    C --> C1["Home dashboard"]
+    A --> C["(root)/layout<br/>sidebar (planned)"]
+    B --> B1["sign-in (placeholder)"]
+    B --> B2["sign-up (placeholder)"]
+    C --> C1["Home (placeholder)"]
     C --> C2["My Banks · Transactions<br/>(planned)"]
 ```
 
@@ -39,7 +41,9 @@ npm run build && npm start
 
 ## 🗺️ Roadmap
 
-- [x] Project scaffold, routing groups, UI primitives
+- [x] Project scaffold, routing groups, icons, UI primitives
+- [ ] Sidebar and dashboard layout
+- [ ] Sign-in and sign-up forms
 - [ ] Authentication backend and sessions
 - [ ] Bank linking and transaction history
 - [ ] Money transfer flow
