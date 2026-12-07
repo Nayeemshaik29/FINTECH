@@ -1,14 +1,20 @@
 # FINTECH 💳
 
-<p align="center"><img src="docs/banner.svg" width="100%" alt="FINTECH banner"/></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/banner-light.svg">
+    <img src=".github/assets/banner-dark.svg" width="100%" alt="FINTECH: three account cards slide in.">
+  </picture>
+</p>
 
 > A modern **banking dashboard front-end** built with Next.js 15, TypeScript and Tailwind CSS: auth screens, a sidebar layout and a home dashboard for accounts and transactions.
 
-![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs)
-![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-CSS-06B6D4?logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-Radix-111111)
+![Next.js](https://img.shields.io/badge/Next.js-15-101828?logo=nextdotjs&logoColor=3B82F6)
+![React](https://img.shields.io/badge/React-19-101828?logo=react&logoColor=3B82F6)
+![TypeScript](https://img.shields.io/badge/TypeScript-101828?logo=typescript&logoColor=6CE9A6)
+![Tailwind](https://img.shields.io/badge/Tailwind-3-101828?logo=tailwindcss&logoColor=6CE9A6)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-Radix-101828?logoColor=6CE9A6)
 
 ## ✨ What's inside
 
@@ -58,6 +64,11 @@ npm run dev      # http://localhost:3000
 npm run build && npm start
 ```
 
+## 🔐 Things to know
+
+- `constants/index.ts` contains Plaid sandbox access tokens and Appwrite item IDs left over from a tutorial. They are sandbox values, but remove them before connecting a real bank integration.
+- The sign-in and sign-up forms only validate input and then open the dashboard. There is no authentication yet.
+
 ## 🗺️ Roadmap
 
 - [x] Scaffold, routing groups, design tokens
@@ -70,4 +81,7 @@ npm run build && npm start
 
 ---
 
-<p align="center">Built by <a href="https://github.com/Nayeemshaik29"><b>Shaik Nayeem Basha</b></a> · <a href="https://nayeem-shaik.vercel.app">Portfolio</a></p>
+## Author
+
+**Shaik Nayeem Basha**, Associate Software Engineer.
+[GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/Nayeemshaik29)
